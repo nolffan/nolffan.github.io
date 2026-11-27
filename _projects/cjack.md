@@ -20,14 +20,14 @@ gallery:
 
 # From the Progress table in cjacksrc's README.
 progress:
-  total: 96.4
-  note: 27,763 of 29,566 functions · retail 1.1
+  total: 96.0
+  note: 27,594 of 29,566 functions · retail 1.1
   bars:
-    - { name: ContractJack.exe, pct: 99.2 }
-    - { name: server.dll, pct: 97.2 }
-    - { name: Object.lto, pct: 96.9 }
-    - { name: Lithtech.exe, pct: 96.7 }
-    - { name: CShell.dll, pct: 94.4 }
+    - { name: ContractJack.exe, pct: 97.6 }
+    - { name: server.dll, pct: 96.9 }
+    - { name: Object.lto, pct: 96.7 }
+    - { name: Lithtech.exe, pct: 96.1 }
+    - { name: CShell.dll, pct: 93.9 }
 ---
 
 Monolith never released Contract J.A.C.K.'s source. But its binaries show it

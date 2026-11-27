@@ -21,18 +21,18 @@ gallery:
 
 # From the table in avp2src's progress/README.md.
 progress:
-  total: 91.7
-  note: 50,472 of 55,918 functions · AvP2 1.0.9.6 and Primal Hunt 1.0.2.2
+  total: 90.1
+  note: 48,854 of 55,947 functions · AvP2 1.0.9.6 and Primal Hunt 1.0.2.2
   bars:
-    - { name: PrimalHunt.exe, pct: 99.3 }
-    - { name: CShell.dll, pct: 98.6 }
-    - { name: Object.lto, pct: 98.2 }
-    - { name: PHObject.lto, pct: 95.2 }
-    - { name: AVP2.exe, pct: 94.6 }
-    - { name: PHCShell.dll, pct: 94.4 }
-    - { name: server.dll, pct: 84.6 }
-    - { name: lithtech.exe, pct: 79.0 }
-    - { name: d3d.ren, pct: 56.2 }
+    - { name: CShell.dll, pct: 97.7 }
+    - { name: PrimalHunt.exe, pct: 97.4 }
+    - { name: Object.lto, pct: 95.9 }
+    - { name: PHCShell.dll, pct: 94.3 }
+    - { name: AVP2.exe, pct: 93.5 }
+    - { name: PHObject.lto, pct: 93.2 }
+    - { name: server.dll, pct: 82.1 }
+    - { name: lithtech.exe, pct: 76.3 }
+    - { name: d3d.ren, pct: 55.2 }
 ---
 
 Both games — Aliens versus Predator 2 and Third Law's expansion, Primal

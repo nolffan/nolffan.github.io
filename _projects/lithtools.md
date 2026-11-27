@@ -42,11 +42,11 @@ tools:
       `.ltb`, back to LithTech 1's Shogo and Blood 2 — and DTX textures.
   - title: Talon tools, decompiled
     glyph: T
-    progress: 56.9
+    progress: 58.2
     text: >-
       DEdit, ModelEdit, the world processors and the 3ds Max and Maya
       plug-ins from NOLF and AvP2, reconstructed as C++ that compiles to the
-      shipped binaries. **56.9%** byte-identical so far.
+      shipped binaries. **58.2%** byte-identical so far.
   - title: Jupiter tools
     glyph: J
     text: >-

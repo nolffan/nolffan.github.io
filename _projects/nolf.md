@@ -24,15 +24,15 @@ gallery_caption: >-
 
 # From the Progress table in nolfsrc's README.
 progress:
-  total: 84.9
-  note: 17,946 of 19,855 functions · retail GOTY 1.004
+  total: 84.8
+  note: 17,889 of 19,856 functions · retail GOTY 1.004
   bars:
-    - { name: Object.lto, pct: 98.9 }
-    - { name: CShell.dll, pct: 98.8 }
+    - { name: Object.lto, pct: 98.8 }
+    - { name: CShell.dll, pct: 98.6 }
     - { name: NOLF.exe, pct: 98.0 }
-    - { name: server.dll, pct: 85.5 }
-    - { name: lithtech.exe, pct: 77.8 }
-    - { name: d3d.ren, pct: 28.3 }
+    - { name: server.dll, pct: 85.1 }
+    - { name: lithtech.exe, pct: 76.4 }
+    - { name: d3d.ren, pct: 29.6 }
 ---
 
 Every binary of the game — the LithTech engine (`lithtech.exe`,
