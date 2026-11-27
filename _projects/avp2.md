@@ -6,8 +6,8 @@ title: Aliens versus Predator 2
 subtitle: With the Primal Hunt expansion · 2001/2002
 engine: LithTech Talon
 repo: avp2src
-status: Work in progress · playable
-status_kind: warn
+status: Playable
+status_kind: good
 
 gallery:
   - { src: /img/avp2-main-menu.jpg, caption: "The main menu", alt: "The main menu of Aliens versus Predator 2" }
