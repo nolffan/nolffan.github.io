@@ -26,6 +26,3 @@ of NOLF and AvP2, with a Direct3D 8 renderer inside the engine. No source
 code or SDK of it was ever released, so every binary is reconstructed from
 the retail game, with the help of our NOLF engine, AvP2 and Monolith's
 released game code.
-
-The work starts here: the retail game installs, and the scoreboard is in
-place.

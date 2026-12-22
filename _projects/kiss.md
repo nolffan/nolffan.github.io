@@ -27,6 +27,3 @@ Shogo and Blood II, developed further. No source of the game or of this
 engine was ever released, so every binary is reconstructed from the
 retail game, with the help of the Shogo source release, the 1998 LithTech
 SDK and our LithTech 1.0 reconstructions.
-
-The work starts here: the retail game installs, and the scoreboard is in
-place.
