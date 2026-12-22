@@ -8,8 +8,8 @@ hero:
     We reconstruct Monolith's early-2000s games and their engine so that
     every executable and DLL compiles back to the exact bytes that shipped,
     with the original compilers. Then we build a *modern* edition on top:
-    widescreen, controllers, restored multiplayer, open-source middleware,
-    and the retail bugs fixed.
+    widescreen, controllers, open-source middleware, and the retail bugs
+    fixed.
 
 approach:
   title: The approach
@@ -50,11 +50,9 @@ footer: >-
    [NOLF 2](https://github.com/haekb/nolf2-modernizer) Modernizers.
 5. [**ChthonVII**](https://github.com/ChthonVII/nolf1-modernizer) and
    **Daniel Gibson**, for their Modernizer fixes.
-6. [**OpenSpy**](https://openspy.net), whose master server brings the
-   internet server lists back to life.
-7. [**OpenMiles**](https://github.com/maci0/openmiles), the open
+6. [**OpenMiles**](https://github.com/maci0/openmiles), the open
    reimplementation of the Miles Sound System.
-8. [**FFmpeg**](https://ffmpeg.org), which our Bink player is built on.
-9. **Wine**, **Proton** and **DXVK**, which run the games on Linux and the
+7. [**FFmpeg**](https://ffmpeg.org), which our Bink player is built on.
+8. **Wine**, **Proton** and **DXVK**, which run the games on Linux and the
    Steam Deck.
-10. **redump.org** and **archive.org**, for verifying and keeping the discs.
+9. **redump.org** and **archive.org**, for verifying and keeping the discs.

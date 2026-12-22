@@ -53,4 +53,3 @@ reconstructed from the retail DLLs.
 - Open-source audio and video, with [OpenMiles](https://github.com/maci0/openmiles) and FFmpeg
 - Fixes and features from the NOLF Modernizer, reimplemented in source
 - Bundled DirectMusic, so the music plays under Wine and Proton
-- Multiplayer backed by [OpenSpy](https://openspy.net)
