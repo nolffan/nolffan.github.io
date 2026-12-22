@@ -1,10 +1,10 @@
 title: nolffan
 tagline: LithTech games, rebuilt from source
 description: >-
-  Preserving Monolith's LithTech-era games by rebuilding them from source,
-  byte for byte: No One Lives Forever, Aliens versus Predator 2,
-  No One Lives Forever 2, Contract J.A.C.K., Tron 2.0, and the LithTech
-  development tools.
+  Preserving the LithTech games by rebuilding them from source, byte for
+  byte: Shogo, Blood II, KISS Psycho Circus, No One Lives Forever, Aliens
+  versus Predator 2, Die Hard: Nakatomi Plaza, No One Lives Forever 2,
+  Contract J.A.C.K., Tron 2.0, and the LithTech development tools.
 github: https://github.com/nolffan
 theme: null   # no GitHub Pages default theme: the layout is ours
 

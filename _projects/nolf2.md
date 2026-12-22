@@ -1,5 +1,5 @@
 ---
-order: 3
+order: 7
 slug: nolf2
 nav: NOLF 2
 title: No One Lives Forever 2
@@ -21,14 +21,14 @@ gallery:
 
 # From the Progress table in nolf2src's README.
 progress:
-  total: 97.5
-  note: 29,506 of 32,912 functions · retail 1.3, engine included
+  total: 98.2
+  note: 30,152 of 32,902 functions · retail 1.3, engine included
   bars:
-    - { name: CShell.dll, pct: 98.2 }
-    - { name: Object.lto, pct: 98.0 }
-    - { name: server.dll, pct: 97.8 }
-    - { name: NOLF2.exe, pct: 97.5 }
-    - { name: Lithtech.exe, pct: 95.5 }
+    - { name: CShell.dll, pct: 99.1 }
+    - { name: Object.lto, pct: 98.8 }
+    - { name: NOLF2.exe, pct: 98.7 }
+    - { name: server.dll, pct: 98.4 }
+    - { name: Lithtech.exe, pct: 96.0 }
 ---
 
 The game code is Monolith's public source release of 1.3, the game's last

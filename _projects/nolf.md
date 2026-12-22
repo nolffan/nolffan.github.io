@@ -1,5 +1,5 @@
 ---
-order: 1
+order: 4
 slug: nolf
 nav: NOLF
 title: No One Lives Forever
@@ -24,15 +24,15 @@ gallery_caption: >-
 
 # From the Progress table in nolfsrc's README.
 progress:
-  total: 84.8
-  note: 17,889 of 19,856 functions · retail GOTY 1.004
+  total: 85.1
+  note: 18,135 of 19,855 functions · retail GOTY 1.004
   bars:
-    - { name: Object.lto, pct: 98.8 }
-    - { name: CShell.dll, pct: 98.6 }
+    - { name: CShell.dll, pct: 99.0 }
+    - { name: Object.lto, pct: 99.0 }
     - { name: NOLF.exe, pct: 98.0 }
-    - { name: server.dll, pct: 85.1 }
-    - { name: lithtech.exe, pct: 76.4 }
-    - { name: d3d.ren, pct: 29.6 }
+    - { name: server.dll, pct: 85.5 }
+    - { name: lithtech.exe, pct: 77.1 }
+    - { name: d3d.ren, pct: 29.8 }
 ---
 
 Every binary of the game — the LithTech engine (`lithtech.exe`,

@@ -1,5 +1,5 @@
 ---
-order: 5
+order: 9
 slug: tron20
 nav: Tron 2.0
 title: Tron 2.0
@@ -21,14 +21,14 @@ gallery:
 
 # From the table in tron20src's progress/README.md.
 progress:
-  total: 87.0
-  note: 31,690 of 36,998 functions · retail Update 2
+  total: 87.8
+  note: 32,502 of 36,975 functions · retail Update 2
   bars:
-    - { name: Tron.exe, pct: 97.8 }
-    - { name: server.dll, pct: 97.5 }
-    - { name: Lithtech.exe, pct: 95.7 }
-    - { name: Object.lto, pct: 84.9 }
-    - { name: CShell.dll, pct: 80.6 }
+    - { name: Tron.exe, pct: 99.1 }
+    - { name: server.dll, pct: 98.3 }
+    - { name: Lithtech.exe, pct: 96.2 }
+    - { name: Object.lto, pct: 85.7 }
+    - { name: CShell.dll, pct: 81.7 }
 ---
 
 Monolith never released Tron 2.0's source. It was built from the same tree

@@ -1,5 +1,5 @@
 ---
-order: 4
+order: 8
 slug: cjack
 title: Contract J.A.C.K.
 subtitle: A prequel to NOLF 2 · version 1.1 (Europe) · 2003
@@ -20,14 +20,14 @@ gallery:
 
 # From the Progress table in cjacksrc's README.
 progress:
-  total: 96.0
-  note: 27,594 of 29,566 functions · retail 1.1
+  total: 96.4
+  note: 27,981 of 29,610 functions · retail 1.1
   bars:
-    - { name: ContractJack.exe, pct: 97.6 }
-    - { name: server.dll, pct: 96.9 }
-    - { name: Object.lto, pct: 96.7 }
-    - { name: Lithtech.exe, pct: 96.1 }
-    - { name: CShell.dll, pct: 93.9 }
+    - { name: ContractJack.exe, pct: 98.1 }
+    - { name: server.dll, pct: 97.2 }
+    - { name: Object.lto, pct: 97.0 }
+    - { name: Lithtech.exe, pct: 96.8 }
+    - { name: CShell.dll, pct: 94.3 }
 ---
 
 Monolith never released Contract J.A.C.K.'s source. But its binaries show it

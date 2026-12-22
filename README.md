@@ -1,7 +1,11 @@
 # nolffan.github.io
 
-The project site for [nolfsrc](https://github.com/nolffan/nolfsrc),
+The project site for [shogosrc](https://github.com/nolffan/shogosrc),
+[blood2src](https://github.com/nolffan/blood2src),
+[kisssrc](https://github.com/nolffan/kisssrc),
+[nolfsrc](https://github.com/nolffan/nolfsrc),
 [avp2src](https://github.com/nolffan/avp2src),
+[diehardsrc](https://github.com/nolffan/diehardsrc),
 [nolf2src](https://github.com/nolffan/nolf2src),
 [cjacksrc](https://github.com/nolffan/cjacksrc),
 [tron20src](https://github.com/nolffan/tron20src) and

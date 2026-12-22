@@ -1,5 +1,5 @@
 ---
-order: 6
+order: 10
 slug: lithtools
 title: lithtools
 subtitle: Tools for the LithTech games and their files
@@ -42,11 +42,11 @@ tools:
       `.ltb`, back to LithTech 1's Shogo and Blood 2 — and DTX textures.
   - title: Talon tools, decompiled
     glyph: T
-    progress: 58.2
+    progress: 82.7
     text: >-
       DEdit, ModelEdit, the world processors and the 3ds Max and Maya
       plug-ins from NOLF and AvP2, reconstructed as C++ that compiles to the
-      shipped binaries. **58.2%** byte-identical so far.
+      shipped binaries. **82.7%** byte-identical so far.
   - title: Jupiter tools
     glyph: J
     text: >-

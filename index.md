@@ -5,11 +5,11 @@ hero:
   kicker: Classified · For preservation purposes
   title: The LithTech games, rebuilt from source.
   lede: >-
-    We reconstruct Monolith's early-2000s games and their engine so that
-    every executable and DLL compiles back to the exact bytes that shipped,
-    with the original compilers. Then we build a *modern* edition on top:
-    widescreen, controllers, open-source middleware, and the retail bugs
-    fixed.
+    We reconstruct the LithTech games of 1998 to 2003, and the engine they
+    run on, so that every executable and DLL compiles back to the exact
+    bytes that shipped, with the original compilers. Then we build a
+    *modern* edition on top: widescreen, controllers, open-source
+    middleware, and the retail bugs fixed.
 
 approach:
   title: The approach
@@ -34,25 +34,29 @@ approach:
         macOS through CrossOver, and natively on Windows.
 
 footer: >-
-  Not made or supported by Monolith Productions. No game data is hosted
+  Not made or supported by Monolith Productions, or by any of the games'
+  developers or publishers. No game data is hosted
   here — you need your own copies of the games.
 ---
 
 ## With thanks
 
 1. **Monolith Productions**, for the games, and for releasing their source.
-2. **LithTech, Inc.** (later **Touchdown Entertainment**), for the Jupiter
+2. **Third Law Interactive**, **Piranha Games** and **Fox Interactive**, for
+   KISS Psycho Circus, Primal Hunt and Die Hard: Nakatomi Plaza.
+3. **LithTech, Inc.** (later **Touchdown Entertainment**), for the Jupiter
    engine.
-3. [**StenApp**](https://github.com/StenApp), for an in-depth knowledge of
+4. [**StenApp**](https://github.com/StenApp), for an in-depth knowledge of
    all things NOLF and LithTech.
-4. **HeyThereCoffeee (haekb)**, for the
+5. **HeyThereCoffeee (haekb)**, for the
    [NOLF](https://github.com/haekb/nolf1-modernizer) and
    [NOLF 2](https://github.com/haekb/nolf2-modernizer) Modernizers.
-5. [**ChthonVII**](https://github.com/ChthonVII/nolf1-modernizer) and
+6. [**ChthonVII**](https://github.com/ChthonVII/nolf1-modernizer) and
    **Daniel Gibson**, for their Modernizer fixes.
-6. [**OpenMiles**](https://github.com/maci0/openmiles), the open
+7. [**OpenMiles**](https://github.com/maci0/openmiles), the open
    reimplementation of the Miles Sound System.
-7. [**FFmpeg**](https://ffmpeg.org), which our Bink player is built on.
-8. **Wine**, **Proton** and **DXVK**, which run the games on Linux and the
+8. [**FFmpeg**](https://ffmpeg.org), which our Bink and Smacker players are
+   built on.
+9. **Wine**, **Proton** and **DXVK**, which run the games on Linux and the
    Steam Deck.
-9. **redump.org** and **archive.org**, for verifying and keeping the discs.
+10. **redump.org** and **archive.org**, for verifying and keeping the discs.
