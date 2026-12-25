@@ -53,4 +53,5 @@ function by function.
 - Raw mouse input
 - High frame rates that play correctly
 - Open-source audio and video, with [OpenMiles](https://github.com/maci0/openmiles) and FFmpeg
+- Multiplayer backed by [333networks](https://333networks.com)
 - Every retail bug found so far, fixed

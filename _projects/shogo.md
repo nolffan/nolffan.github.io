@@ -39,3 +39,4 @@ The game code is already byte-identical in every function.
 - High frame rates that play correctly
 - Open-source audio and video, with [OpenMiles](https://github.com/maci0/openmiles) and FFmpeg
 - Music that plays on modern Windows, Wine and Proton
+- Multiplayer backed by [333networks](https://333networks.com)

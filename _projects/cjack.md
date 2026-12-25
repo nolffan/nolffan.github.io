@@ -43,3 +43,4 @@ the retail binaries are, compiled with Visual C++ .NET 2003 under Wine.
 - Intro movies through our FFmpeg-based Bink player
 - Speech plays with no codec to install
 - NOLF 2 Modernizer fixes, carried over
+- Multiplayer backed by [333networks](https://333networks.com)

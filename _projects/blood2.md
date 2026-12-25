@@ -39,3 +39,4 @@ on LithTech 1.0 — compiled with Visual C++ 5.0 and Intel C/C++ under Wine.
 - High frame rates that play correctly
 - Open-source audio and video, with [OpenMiles](https://github.com/maci0/openmiles) and FFmpeg
 - Music that plays on modern Windows, Wine and Proton
+- Multiplayer backed by [333networks](https://333networks.com)

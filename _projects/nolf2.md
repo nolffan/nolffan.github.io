@@ -47,3 +47,4 @@ directory.
 - High frame rates that play correctly
 - Our own Bink player on FFmpeg — no RAD binaries
 - NOLF 2 Modernizer fixes, reimplemented in source
+- Multiplayer backed by [333networks](https://333networks.com)

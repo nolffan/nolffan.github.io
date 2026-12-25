@@ -8,8 +8,8 @@ hero:
     We reconstruct the LithTech games of 1998 to 2003, and the engine they
     run on, so that every executable and DLL compiles back to the exact
     bytes that shipped, with the original compilers. Then we build a
-    *modern* edition on top: widescreen, controllers, open-source
-    middleware, and the retail bugs fixed.
+    *modern* edition on top: widescreen, controllers, restored
+    multiplayer, open-source middleware, and the retail bugs fixed.
 
 approach:
   title: The approach
@@ -53,10 +53,12 @@ footer: >-
    [NOLF 2](https://github.com/haekb/nolf2-modernizer) Modernizers.
 6. [**ChthonVII**](https://github.com/ChthonVII/nolf1-modernizer) and
    **Daniel Gibson**, for their Modernizer fixes.
-7. [**OpenMiles**](https://github.com/maci0/openmiles), the open
+7. [**333networks**](https://333networks.com), whose master server brings the
+   internet server lists back to life.
+8. [**OpenMiles**](https://github.com/maci0/openmiles), the open
    reimplementation of the Miles Sound System.
-8. [**FFmpeg**](https://ffmpeg.org), which our Bink and Smacker players are
+9. [**FFmpeg**](https://ffmpeg.org), which our Bink and Smacker players are
    built on.
-9. **Wine**, **Proton** and **DXVK**, which run the games on Linux and the
+10. **Wine**, **Proton** and **DXVK**, which run the games on Linux and the
    Steam Deck.
-10. **redump.org** and **archive.org**, for verifying and keeping the discs.
+11. **redump.org** and **archive.org**, for verifying and keeping the discs.
