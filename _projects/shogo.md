@@ -6,8 +6,8 @@ title: Shogo
 subtitle: Mobile Armor Division · 2.2 (Europe) · 1998
 engine: LithTech 1.0
 repo: shogosrc
-status: Work in progress · playable
-status_kind: warn
+status: Playable
+status_kind: good
 
 gallery:
   - { src: /img/shogo-00-main-menu.jpg, caption: "The main menu", alt: "The main menu" }
