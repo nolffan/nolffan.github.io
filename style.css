@@ -235,7 +235,7 @@ footer p { margin: .4em 0; }
 
 /* ---------- beyond LithTech: the annex after the timeline ---------- */
 .annex-head { padding-top: 56px !important; padding-bottom: 40px !important; border-top: 3px double var(--line); }
-.annex-head h2 { margin: .1em 0 .3em; }
+.annex-head h2 { margin: .1em auto .3em; }
 .annex-intro p { max-width: 760px; margin: 0; color: var(--muted); font-size: 1.05rem; }
 .chip.annex { background: transparent; box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.55); }
 .chip.annex:hover { background: rgba(0,0,0,.22); }
