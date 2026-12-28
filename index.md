@@ -33,6 +33,14 @@ approach:
         Builds run under Wine and Proton on Linux and the Steam Deck, on
         macOS through CrossOver, and natively on Windows.
 
+# Games on other engines, after the timeline (projects with `annex: true`).
+annex:
+  kicker: Annex
+  title: Beyond LithTech
+  text: >-
+    The same work on games of the era that run on other engines: every
+    binary rebuilt to the retail bytes, with a modern build on top.
+
 footer: >-
   Not made or supported by Monolith Productions, or by any of the games'
   developers or publishers. No game data is hosted
@@ -42,8 +50,9 @@ footer: >-
 ## With thanks
 
 1. **Monolith Productions**, for the games, and for releasing their source.
-2. **Third Law Interactive**, **Piranha Games** and **Fox Interactive**, for
-   KISS Psycho Circus, Primal Hunt and Die Hard: Nakatomi Plaza.
+2. **Third Law Interactive**, **Piranha Games**, **Fox Interactive** and
+   **NovaLogic**, for KISS Psycho Circus, Primal Hunt, Die Hard: Nakatomi
+   Plaza and Delta Force: Black Hawk Down.
 3. **LithTech, Inc.** (later **Touchdown Entertainment**), for the Jupiter
    engine.
 4. [**StenApp**](https://github.com/StenApp), for an in-depth knowledge of
@@ -59,6 +68,8 @@ footer: >-
    reimplementation of the Miles Sound System.
 9. [**FFmpeg**](https://ffmpeg.org), which our Bink and Smacker players are
    built on.
-10. **Wine**, **Proton** and **DXVK**, which run the games on Linux and the
+10. [**SDL**](https://www.libsdl.org), which our Delta Force build's sound
+   goes through.
+11. **Wine**, **Proton** and **DXVK**, which run the games on Linux and the
    Steam Deck.
-11. **redump.org** and **archive.org**, for verifying and keeping the discs.
+12. **redump.org** and **archive.org**, for verifying and keeping the discs.
