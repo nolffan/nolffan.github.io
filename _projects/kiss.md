@@ -6,20 +6,20 @@ title: KISS Psycho Circus
 subtitle: The Nightmare Child · 1.13 (Europe) · 2000
 engine: LithTech 1.5
 repo: kisssrc
-status: Work in progress · not yet playable
-status_kind: bad
+status: Work in progress · playable
+status_kind: warn
 
 # From the table in kisssrc's progress/README.md.
 progress:
-  total: 0.0
-  note: 0 of 18,213 functions · retail 1.13
+  total: 60.9
+  note: 14,071 of 18,090 functions · retail 1.13
   bars:
-    - { name: client.exe, pct: 0.0 }
-    - { name: server.dll, pct: 0.0 }
-    - { name: d3d.ren, pct: 0.0 }
-    - { name: psycho.exe, pct: 0.0 }
-    - { name: cshell.dll, pct: 0.0 }
-    - { name: object.lto, pct: 0.0 }
+    - { name: psycho.exe, pct: 99.4 }
+    - { name: server.dll, pct: 79.9 }
+    - { name: client.exe, pct: 73.4 }
+    - { name: object.lto, pct: 59.5 }
+    - { name: cshell.dll, pct: 54.3 }
+    - { name: d3d.ren, pct: 40.5 }
 ---
 
 Third Law's KISS Psycho Circus runs on LithTech 1.5, Monolith's engine of
