@@ -12,14 +12,18 @@
 </head>
 <body>
 {%- assign projects = site.projects | sort: 'order' -%}
-{%- comment %} The files are numbered from 00: `order` 1 is File 00. {% endcomment -%}
+{%- assign timeline = projects | where_exp: "p", "p.annex != true" -%}
+{%- assign annex = projects | where: "annex", true -%}
 
 <header class="hero">
   <nav class="topnav">
     <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
     <div class="links">
-      {%- for p in projects %}
+      {%- for p in timeline %}
       <a href="#{{ p.slug }}">{{ p.nav | default: p.title }}</a>
+      {%- endfor %}
+      {%- for p in annex %}
+      <a class="annex-link" href="#{{ p.slug }}">{{ p.nav | default: p.title }}</a>
       {%- endfor %}
       <a class="gh" href="{{ site.github }}" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 16 16" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg></a>
     </div>
@@ -29,9 +33,12 @@
     <h1>{{ page.hero.title }}</h1>
     <div class="lede">{{ page.hero.lede | markdownify }}</div>
     <div class="dossier-strip">
-      {%- for p in projects %}
+      {%- for p in timeline %}
       {%- assign n = p.order | minus: 1 %}
       <a href="#{{ p.slug }}" class="chip"><span>{% if n < 10 %}0{% endif %}{{ n }}</span> {{ p.title }}</a>
+      {%- endfor %}
+      {%- for p in annex %}
+      <a href="#{{ p.slug }}" class="chip annex"><span>A{{ forloop.index }}</span> {{ p.title }}</a>
       {%- endfor %}
     </div>
   </div>
@@ -53,87 +60,37 @@
 </section>
 {%- endif %}
 
-{%- for p in projects %}
-{%- assign repo_url = site.github | append: '/' | append: p.repo %}
-<section id="{{ p.slug }}" class="project{% cycle '', ' alt' %}">
-  <div class="project-head">
-    {%- assign n = p.order | minus: 1 %}
-    <span class="file-no">File {% if n < 10 %}0{% endif %}{{ n }}</span>
-    <div class="title-row">
-      <h2>{{ p.title }}</h2>
-      {%- if p.status %}
-      <p class="stamp{% if p.status_kind %} {{ p.status_kind }}{% endif %}">{{ p.status }}</p>
-      {%- endif %}
-    </div>
-    <div class="sub-row">
-      <p class="sub">{{ p.subtitle }} · <a href="{{ repo_url }}">nolffan/{{ p.repo }}</a></p>
-      {%- if p.engine %}
-      <p class="engine">{{ p.engine }}</p>
-      {%- endif %}
-    </div>
-  </div>
-
-  {%- if p.gallery %}
-  <div class="gallery{% if p.gallery.size == 2 %} two{% endif %}{% if p.gallery_uncropped %} uncropped{% endif %}">
-    {%- for g in p.gallery %}
-    <figure{% if p.gallery_uncropped and g.width %} style="flex-grow: {{ g.width | times: 1.0 | divided_by: g.height | round: 4 }}"{% endif %}><img src="{{ g.src | relative_url }}" alt="{{ g.alt | default: g.caption }}"{% if g.width %} width="{{ g.width }}" height="{{ g.height }}"{% endif %} loading="lazy"><figcaption>{{ g.caption }}</figcaption></figure>
-    {%- endfor %}
-  </div>
-  {%- if p.gallery_caption %}<p class="caption">{{ p.gallery_caption }}</p>{% endif %}
-  {%- endif %}
-
-  {%- if p.tools %}
-  <div class="intro">{{ p.content }}</div>
-  <div class="tool-grid">
-    {%- for t in p.tools %}
-    <div class="tool">
-      {%- if t.icon %}
-      <img src="{{ t.icon | relative_url }}" alt="" width="64" height="64">
-      {%- else %}
-      <div class="glyph">{{ t.glyph | default: t.title | slice: 0 }}</div>
-      {%- endif %}
-      <h3>{{ t.title }}</h3>
-      {{ t.text | markdownify }}
-      {%- if t.progress %}<div class="mini-bar"><b style="--p:{{ t.progress }}"></b></div>{% endif %}
-    </div>
-    {%- endfor %}
-  </div>
-  {%- if p.formats %}
-  <h4 class="formats-title">{{ p.formats_title | default: 'File formats' }}</h4>
-  <ul class="formats">
-    {%- for f in p.formats %}
-    <li><code>{{ f.ext }}</code><span>{{ f.name }}</span></li>
-    {%- endfor %}
-  </ul>
-  {%- endif %}
-  {%- if p.footnote %}<p class="muted center">{{ p.footnote }}</p>{% endif %}
-  <p class="center">
-    <a class="btn" href="{{ repo_url }}">View {{ p.repo }} →</a>
-    <a class="btn ghost" href="{{ repo_url }}/releases">Releases</a>
-  </p>
-  {%- else %}
-  <div class="two-col">
-    <div class="project-body">{{ p.content }}</div>
-    {%- if p.progress %}
-    <div class="progress-panel">
-      <h4>Byte-identical code</h4>
-      <div class="big"><span>{{ p.progress.total }}</span>%</div>
-      <p class="muted">{{ p.progress.note }}</p>
-      <ul class="bars">
-        {%- for b in p.progress.bars %}
-        <li><span title="{{ b.name }}">{{ b.name }}</span><b style="--p:{{ b.pct }}"></b><i>{{ b.pct }}</i></li>
-        {%- endfor %}
-      </ul>
-      <a class="btn" href="{{ repo_url }}">View {{ p.repo }} →</a>
-      <a class="btn ghost" href="{{ repo_url }}/releases">Releases</a>
-    </div>
-    {%- endif %}
-  </div>
-  {%- endif %}
-</section>
+{%- comment %} The timeline: the LithTech games in release order, then the
+tools; numbered from File 00. The sections alternate backgrounds after the
+approach (the darker one). {% endcomment %}
+{%- for p in timeline %}
+{%- assign n = p.order | minus: 1 %}
+{%- capture label %}File {% if n < 10 %}0{% endif %}{{ n }}{% endcapture %}
+{%- assign k = forloop.index0 | modulo: 2 %}
+{%- if k == 1 %}{% assign alt = true %}{% else %}{% assign alt = false %}{% endif %}
+{% include project.html p=p label=label alt=alt %}
 {%- endfor %}
 
-<section class="closing">
+{%- comment %} Games on other engines: after the timeline, under a divider of
+their own, as Annex A1, A2... {% endcomment %}
+{%- assign k = timeline.size | modulo: 2 %}
+{%- if annex.size > 0 %}
+<section id="annex" class="annex-head{% if k == 1 %} alt{% endif %}">
+  <span class="file-no">{{ page.annex.kicker }}</span>
+  <h2>{{ page.annex.title }}</h2>
+  <div class="annex-intro">{{ page.annex.text | markdownify }}</div>
+</section>
+{%- for p in annex %}
+{%- capture label %}Annex A{{ forloop.index }}{% endcapture %}
+{%- assign k = timeline.size | plus: 1 | plus: forloop.index0 | modulo: 2 %}
+{%- if k == 1 %}{% assign alt = true %}{% else %}{% assign alt = false %}{% endif %}
+{% include project.html p=p label=label alt=alt %}
+{%- endfor %}
+{%- endif %}
+
+{%- assign k = timeline.size | plus: annex.size | modulo: 2 %}
+{%- if annex.size > 0 %}{% assign k = k | plus: 1 | modulo: 2 %}{% endif %}
+<section class="closing{% if k == 1 %} alt{% endif %}">
 {{ content }}
 </section>
 
