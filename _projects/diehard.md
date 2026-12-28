@@ -11,11 +11,11 @@ status_kind: bad
 
 # From the table in diehardsrc's progress/README.md.
 progress:
-  total: 0.0
-  note: 0 of 14,236 functions · retail 1.04
+  total: 3.3
+  note: 1,078 of 14,230 functions · retail 1.04
   bars:
+    - { name: server.dll, pct: 25.2 }
     - { name: Lithtech.exe, pct: 0.0 }
-    - { name: server.dll, pct: 0.0 }
     - { name: Nakatomi.exe, pct: 0.0 }
     - { name: CShell.dll, pct: 0.0 }
     - { name: Object.lto, pct: 0.0 }

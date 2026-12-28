@@ -29,8 +29,8 @@ progress:
     - { name: Shogo.exe, pct: 99.5 }
     - { name: server.dll, pct: 86.5 }
     - { name: Client.exe, pct: 81.9 }
-    - { name: d3d.ren, pct: 24.8 }
     - { name: soft.ren, pct: 36.7 }
+    - { name: d3d.ren, pct: 24.8 }
 ---
 
 The first LithTech game. Monolith released Shogo's game code in 1999, but

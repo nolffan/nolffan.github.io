@@ -21,18 +21,18 @@ gallery:
 
 # From the table in blood2src's progress/README.md.
 progress:
-  total: 88.4
-  note: 12,783 of 14,682 functions · retail 2.1 and The Nightmare Levels
+  total: 89.7
+  note: 12,913 of 14,646 functions · retail 2.1 and The Nightmare Levels
   bars:
     - { name: CShell.dll, pct: 99.9 }
     - { name: NMCShell.dll, pct: 99.9 }
     - { name: BLOOD2.EXE, pct: 98.9 }
     - { name: Object.lto, pct: 97.8 }
     - { name: NMObject.lto, pct: 97.7 }
-    - { name: SERVER.DLL, pct: 71.0 }
-    - { name: CLIENT.EXE, pct: 59.9 }
-    - { name: D3D.REN, pct: 74.1 }
-    - { name: SOFT.REN, pct: 36.7 }
+    - { name: SERVER.DLL, pct: 76.9 }
+    - { name: D3D.REN, pct: 74.7 }
+    - { name: CLIENT.EXE, pct: 66.5 }
+    - { name: SOFT.REN, pct: 40.3 }
 ---
 
 Blood II and its expansion, The Nightmare Levels. Monolith released Blood

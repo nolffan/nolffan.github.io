@@ -24,8 +24,8 @@ gallery_caption: >-
 
 # From the Progress table in nolfsrc's README.
 progress:
-  total: 85.1
-  note: 18,135 of 19,855 functions · retail GOTY 1.004
+  total: 85.0
+  note: 18,408 of 20,143 functions · retail GOTY 1.004
   bars:
     - { name: CShell.dll, pct: 99.0 }
     - { name: Object.lto, pct: 99.0 }
