@@ -6,8 +6,8 @@ title: Blood II
 subtitle: The Chosen, with The Nightmare Levels · 2.1 (Europe) · 1998/1999
 engine: LithTech 1.0
 repo: blood2src
-status: Work in progress · playable
-status_kind: warn
+status: Playable
+status_kind: good
 
 gallery:
   - { src: /img/blood2-00-main-menu.jpg, caption: "The main menu", alt: "The main menu" }
