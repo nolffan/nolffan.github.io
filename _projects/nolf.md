@@ -10,17 +10,16 @@ status: Playable
 status_kind: good
 
 gallery:
-  - { src: /img/nolf-01-main-menu.jpg, caption: "The main menu", alt: "The main menu" }
-  - { src: /img/nolf-02-unity-headquarters.jpg, caption: "UNITY headquarters", alt: "UNITY headquarters" }
-  - { src: /img/nolf-03-morocco-rooftops.jpg, caption: "Misfortune in Morocco", alt: "Misfortune in Morocco: the rooftops of Marrakech" }
-  - { src: /img/nolf-04-morocco-alley.jpg, caption: "Misfortune in Morocco", alt: "Misfortune in Morocco: a guard in an alley, with his shadow" }
-  - { src: /img/nolf-05-berlin-by-night.jpg, caption: "Berlin by Night", alt: "Berlin by Night" }
-  - { src: /img/nolf-06-plane.jpg, caption: "Unexpected Turbulence", alt: "Unexpected Turbulence: on board the plane" }
-  - { src: /img/nolf-07-fireplace.jpg, caption: "The Dive", alt: "The Dive: a room with a fireplace" }
-  - { src: /img/nolf-08-alpine-village.jpg, caption: "Alpine Intrigue", alt: "Alpine Intrigue: a village in the German Alps" }
+  - { src: /img/nolf-00-main-menu.jpg, caption: "The main menu", alt: "The main menu" }
+  - { src: /img/nolf-01-unity-hq.jpg, caption: "UNITY headquarters", alt: "UNITY headquarters" }
+  - { src: /img/nolf-02-morocco-monkey-conversation.jpg, caption: "Misfortune in Morocco", alt: "Misfortune in Morocco: a man offers a monkey in a courtyard. Subtitle: 'Sorry, I don't want a monkey.'" }
+  - { src: /img/nolf-03-berlin-cutscene.jpg, caption: "Berlin by Night", alt: "Berlin by Night: the gate of the STASI records and research facility, with the mission text" }
+  - { src: /img/nolf-04-unexpected-turb-combat.jpg, caption: "Unexpected Turbulence", alt: "Unexpected Turbulence: a fight on board the plane, with the screen red from damage" }
+  - { src: /img/nolf-05-inn-combat.jpg, caption: "A fight in an inn", alt: "Two armed men at the end of a panelled corridor in an inn" }
+  - { src: /img/nolf-06-boss-fight.jpg, caption: "A boss fight", alt: "A boss fight: an enemy in a lightning shield, with his health bar at the top" }
+  - { src: /img/nolf-07-sub-stealth.jpg, caption: "A submarine base", alt: "A submarine base: two guards beyond a corner. Subtitle: 'Well, then, don't count on anybody being here to unload the sub.'" }
 gallery_caption: >-
-  The modern build at 1920×1080: Direct3D 9 with antialiasing, model
-  shadows, 32-bit textures and 16× anisotropic filtering.
+  The modern build, from 3840×2160 screenshots.
 
 # From the Progress table in nolfsrc's README.
 progress:
